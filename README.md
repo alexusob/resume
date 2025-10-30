@@ -4,7 +4,7 @@
 *   📞 +7 (910) 474-96-69
 *   ✉️ alexusob@gmail.com
 *   💼 https://www.linkedin.com/in/alexander-sobakinskikh
-*   🐙 [github.com/ivanpetrov](https://github.com/ivanpetrov)
+*   🐙 https://alexusob.github.io/ASobakinskikh/
 
 **Профессиональный профиль**
 **Senior Data & Analytics Leader** с 15+ летним опытом в финансовом секторе. Эксперт в построении сквозных аналитических решений от ETL-процессов до бизнес-дашбордов. Успешный опыт управления командами до 8 человек и реализации комплексных IT-проектов в банковской сфере.
